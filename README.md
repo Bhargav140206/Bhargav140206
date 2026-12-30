@@ -12,7 +12,7 @@ I'm a BCA Game Development student at **Ajeenkya DY Patil University** and curre
 
 ## What I use
 
-- **Game Engine:** Unity (2D/3D,  Unreal Engine
+- **Game Engine:** Unity (2D/3D),  Unreal Engine
 - **Programming:** C#, C++
 - **Gameplay Systems:** Player movement and controllers, shooting mechanics, collision detection and physics, health systems, scoring, obstacle spawning, game flow, state machines
 - **Unity Development:** GameObjects and components, prefabs, rigidbodies and colliders, UI integration, scene management, animation workflows, basic optimization
